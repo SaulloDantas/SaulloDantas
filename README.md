@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,flutter,dart" alt="Kotlin, Java, Android Studio, Flutter, Dart" />
+<img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,flutter,dart,angular" alt="Kotlin, Java, Android Studio, Flutter, Dart" />
 <img src="https://skillicons.dev/icons?i=go,spring,python,fastapi,nodejs,ts" alt="Go, Spring, Python, FastAPI, Node.js, TypeScript" />
 <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,firebase,supabase" alt="PostgreSQL, MySQL, Redis, Firebase, Supabase" />
 <img src="https://skillicons.dev/icons?i=docker,aws,linux,git,jenkins" alt="Docker, AWS, Linux, Git, Jenkins" />
