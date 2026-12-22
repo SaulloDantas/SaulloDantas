@@ -1,44 +1,44 @@
-# <p align="center"> Saullo Paulo </p>
+<h1 align="center">Olá, eu sou o Saullo 👋</h1>
 
-### <p align="center"> Software Engineer | Mobile & Backend Developer | AI Engineer </p>
+<h3 align="center">Software Engineer · Mobile & Backend · AI</h3>
 
 <p align="center">
-Desenvolvedor de Software com experiência em **Android Nativo, Flutter, Backend e Inteligência Artificial**, focado na construção de aplicações escaláveis e soluções que resolvem problemas reais de negócio.
+  Construo apps, APIs e automações com IA que resolvem problemas reais.
 </p>
 
 <p align="center">
-Atuo no desenvolvimento de aplicações mobile com Kotlin, Jetpack Compose e Flutter, além da criação de APIs REST utilizando Spring Boot e Go.
+<img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,flutter,dart" alt="Kotlin, Java, Android Studio, Flutter, Dart" />
+<img src="https://skillicons.dev/icons?i=go,spring,python,fastapi,nodejs,ts" alt="Go, Spring, Python, FastAPI, Node.js, TypeScript" />
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,firebase,supabase" alt="PostgreSQL, MySQL, Redis, Firebase, Supabase" />
+<img src="https://skillicons.dev/icons?i=docker,aws,linux,git,jenkins" alt="Docker, AWS, Linux, Git, Jenkins" />
 </p>
 
 <p align="center">
-Tenho experiência prática na aplicação de Inteligência Artificial em sistemas reais, desenvolvendo agentes inteligentes para automação de processos jurídicos, triagem de exames médicos e cobrança automatizada. Trabalho com integração de LLMs, engenharia de prompts e automação de workflows utilizando n8n.
+  <a href="https://www.linkedin.com/in/saullodantas/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:saullo.programador@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 </p>
 
+## 📊 GitHub
 
----
-
-### <p align="center">💻 Tech Stack</p>
-
-<p align="center"> 
-  <img src="https://skillicons.dev/icons?i=kotlin,java,flutter,dart,spring,go,python,nodejs" /> 
+<p align="center">
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api?username=SaulloDantas&show_icons=true&theme=nightowl&hide_border=true" alt="Estatísticas do GitHub" />
+  <img height="170" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=SaulloDantas&layout=compact&langs_count=8&theme=nightowl&hide_border=true" alt="Linguagens mais usadas" />
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,firebase,aws,docker,git,github" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/AI%20Agents-111111?style=for-the-badge&logo=openai&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=googlegemini&logoColor=white"/>
-  <img src="https://img.shields.io/badge/n8n-Automation-EA4B71?style=for-the-badge&logo=n8n&logoColor=white"/> 
+  <img src="https://streak-stats.demolab.com/?user=SaulloDantas&theme=nightowl&hide_border=true" alt="Sequência de contribuições" />
 </p>
 
 ---
 
-### <p align="center">📫 Let's Connect</p>
+## 🚀 Sobre mim
 
-<p align="center">
-&#x20; <a href="https://github.com/Saullo-Programador">
-&#x20; <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-&#x20; </a>
-</p>
+- 💼 **Software Engineer Mobile/Backend** na CROSOFTEN (desde out/2024)
+- 👨‍🏫 **Instrutor de Informática** no CEBRAC (desde nov/2024)
+- 🎓 Cursando **Engenharia de Software** na Anhanguera (conclusão em 2027)
+- 📍 Cariri, Ceará, Brasil
+- 🌎 Português (nativo) · Espanhol (avançado) · Inglês (intermediário)
+  
+---
+
+<p align="center"><i>"Transformando ideias em software e software em soluções reais."</i></p>
